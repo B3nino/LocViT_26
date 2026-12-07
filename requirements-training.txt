@@ -1,0 +1,9 @@
+# Install in a separate supported 64-bit Python 3.12 environment.
+# Install PyTorch appropriate to your GPU using pytorch.org instructions first.
+Pillow>=10,<13
+PyYAML>=6,<7
+ultralytics>=8.3,<9
+onnx>=1.17,<2
+onnxruntime>=1.20,<2
+opencv-python>=4.10,<5
+

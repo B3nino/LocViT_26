@@ -1,0 +1,14 @@
+workspace/
+runtime.local.json
+__pycache__/
+*.pyc
+.venv/
+*.pt
+*.onnx
+*.provenance.json
+*.zip
+qa/
+*.log
+releases/
+
+
